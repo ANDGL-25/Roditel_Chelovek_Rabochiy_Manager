@@ -22,8 +22,8 @@ namespace roditel_rabochie
         }
 
         // Конструктор с параметрами
-        public Manager(string Name, DateTime BirthDate, double HourlyRate, DateTime EmploymentDate)
-            : base(Name, BirthDate, 0, EmploymentDate)
+        public Manager(string fio, DateTime data, double HourlyRate, DateTime EmploymentDate)
+            : base(fio, data, 0, EmploymentDate)
         {
             this.HourlyRate = HourlyRate;
             Console.WriteLine("Конструктор Manager с параметрами");

@@ -30,8 +30,8 @@ namespace roditel_rabochie
             }
 
             // Конструктор с параметрами
-            public Employee(string Name, DateTime BirthDate, double Salary, DateTime EmploymentDate)
-                : base(Name, BirthDate)
+            public Employee(string fio, DateTime data, double Salary, DateTime EmploymentDate)
+                : base(fio, data)
             {
                 this.Salary = Salary;
                 this.EmploymentDate = EmploymentDate;
